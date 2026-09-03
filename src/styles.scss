@@ -281,7 +281,7 @@ input:-webkit-autofill:active {
 
 //bg-[linear-gradient(65deg,#E40035_0%,#F60A48_25%,#F20755_35%,#DC087D_50%,#9717E7_75%,#6C00F5_100%)]
 .main-button {
-  @apply text-gray dark:text-gray-900 px-6 py-2.5 rounded-xl font-semibold
+  @apply text-gray dark:text-gray-900 px-6 py-2.5 rounded-md font-semibold
   bg-[linear-gradient(65deg,#FD2FCF_0%,#FA218F_25%,#F5177C_35%,#D80984_50%,#A51DE4_75%,#7203F4_100%)]
   shadow-[0_0_10px_2px_rgba(220,8,125,0.5)]
   hover:shadow-[0_0_18px_4px_rgba(165,29,228,0.7)]
@@ -312,7 +312,7 @@ button.active {
 }
 
 .section-subject {
-  @apply rounded-xl transition-animation bg-gray-200 px-5 py-1;
+  @apply rounded-md transition-animation bg-gray-200 px-5 py-1;
 }
 
 .about-section-title {

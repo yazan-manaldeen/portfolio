@@ -14,9 +14,9 @@
        (load)="onImageLoad()"
        [alt]="imgAlt"
        [src]="imgSrc"
-       class="absolute h-full w-full inset-0 rounded-xl object-cover shadow-lg"/>
+       class="absolute h-full w-full inset-0 rounded-md object-cover shadow-lg"/>
 </div>
 <div *ngIf="isError" [class.error-show]="isError"
-     class="normal-text absolute inset-0 flex items-center justify-center text-gray-900 text-center p-4 transition-animation bg-gray/30 rounded-xl">
+     class="normal-text absolute inset-0 flex items-center justify-center text-gray-900 text-center p-4 transition-animation bg-gray/30 rounded-md">
   {{ 'imgFailed' | translate }}
 </div>

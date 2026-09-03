@@ -63,7 +63,7 @@
           </span>
           <div *ngIf="(progress$ | async) >= 0 && (progress$ | async) < 100"
                [style.width.%]="(progress$ | async)"
-               class="absolute rounded-xl inset-0 bg-gray-900 transition-all duration-200">
+               class="absolute rounded-md inset-0 bg-gray-900 transition-all duration-200">
           </div>
         </button>
       </div>

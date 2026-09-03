@@ -35,6 +35,22 @@
     "title": "Here is a quick summary of my most recent experiences:",
     "experiences": [
       {
+        "logo": "tbn-absaugtechnik-logo.png",
+        "title": "Service Technician",
+        "url": "https://www.tbn-absaugtechnik.de/",
+        "position": "Service Technician for Extraction Technology",
+        "company": "TBN Absaugtechnik GmbH",
+        "description": [
+          "Maintenance and repair of industrial vacuum cleaners and extraction systems.",
+          "Installation of piping systems and extraction equipment.",
+          "Preparation of detailed inspection reports.",
+          "Technical customer support in the field.",
+          "Warehouse logistics (incoming goods inspection and shipping preparation)."
+        ],
+        "startDate": "May 2026",
+        "endDate": "Aug 2026"
+      },
+      {
         "logo": "smart-software-solutions-logo.png",
         "title": "Software developer",
         "url": "https://smartsoft-co.com/",

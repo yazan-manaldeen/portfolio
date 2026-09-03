@@ -35,6 +35,22 @@
     "title": "Hier ist eine kurze Zusammenfassung meiner neuesten Erfahrungen:",
     "experiences": [
       {
+        "logo": "tbn-absaugtechnik-logo.png",
+        "title": "Servicetechniker",
+        "url": "https://www.tbn-absaugtechnik.de/",
+        "position": "Servicetechniker für Absaugtechnik",
+        "company": "TBN Absaugtechnik GmbH",
+        "description": [
+          "Wartung und Reparatur von Industriesaugern und Absauganlagen.",
+          "Montage von Rohrleitungssystemen und Absaugvorrichtungen.",
+          "Erstellung detaillierter Prüfprotokolle.",
+          "Technische Kundenberatung im Außendienst.",
+          "Lagerlogistik (Wareneingangskontrolle und Versandvorbereitung)."
+        ],
+        "startDate": "Mai 2026",
+        "endDate": "Aug 2026"
+      },
+      {
         "logo": "smart-software-solutions-logo.png",
         "title": "Softwareentwickler",
         "url": "https://smartsoft-co.com/",

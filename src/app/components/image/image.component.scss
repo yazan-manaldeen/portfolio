@@ -1,15 +1,15 @@
 .image-layer-1 {
-  @apply absolute inset-0 rounded-xl opacity-30 blur-md
+  @apply absolute inset-0 rounded-md opacity-30 blur-md
   bg-[linear-gradient(65deg,#E40035_0%,#F60A48_25%,#F20755_35%,#DC087D_50%,#9717E7_75%,#6C00F5_100%)];
 }
 
 .image-layer-2 {
-  @apply absolute inset-0 rounded-xl opacity-30 blur-lg
+  @apply absolute inset-0 rounded-md opacity-30 blur-lg
   bg-[linear-gradient(138deg,#FF31D9_0%,#FF5BE100_100%)];
 }
 
 .glass-bg {
-  @apply absolute inset-0 rounded-xl bg-gray-500/10 backdrop-blur-xl border border-gray-500/20 shadow-2xl;
+  @apply absolute inset-0 rounded-md bg-gray-500/10 backdrop-blur-xl border border-gray-500/20 shadow-2xl;
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
 }
 

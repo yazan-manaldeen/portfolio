@@ -19,7 +19,7 @@
                   'bg-gray-900': (idx % 2 !== 0),
                   'bg-gray': (idx % 2 === 0),
                }"
-             class="inline-block rounded-xl p-2">
+             class="inline-block rounded-md p-2">
           <img *ngIf="!project.url" [alt]="project.name + (project.shortname ? ' (' + project.shortname + ')' : '')"
                [src]="'assets/images/projects/' + project.logo"
                class="max-w-[80px]">
